@@ -1,3 +1,4 @@
+
 import random
 
 GRID_SIZE = 4
@@ -14,7 +15,7 @@ class ParadoxGrid:
         print("\n================ PARADOX GRID ================")
         for row in self.grid:
             print(" | ".join(f"{x:2}" for x in row))
-        print("\nEntropy:", self.entropy)
+        print("\nEntropy:", self.entropy)   
         print("Timeline Bias:", self.timeline_bias)
         print("Moves Left:", MAX_MOVES - self.moves)
 
